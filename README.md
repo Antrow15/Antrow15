@@ -52,7 +52,7 @@ I care about clean architecture, practical AI tooling, and shipping software tha
 
 | Role | Organization | Period | Tags |
 |------|--------------|--------|------|
-| **System Engineer (Grade C1)** | **Tata Consultancy Services (TCS)** · Chennai | Present | `Grade C1` |
+| **System Engineer (Grade C1)** | **Tata Consultancy Services (TCS)** · Chennai | 15 Oct 2026 – Present | `Grade C1` |
 | Intern Software Engineer | Imperium Software Technologies · Chennai | Feb 2026 – Apr 2026 | `AI` `RAG` `Flowise` `Ollama` |
 | Associate Analyst | Deloitte USI · Hyderabad | Aug 2023 – Aug 2024 | `Java` `Spring Boot` `Angular` `Enterprise` |
 | Game Designer Intern | Hoopoe Infoedge · Chennai | Jan 2023 – Aug 2023 | `Unity` `C#` `Play Store` |
